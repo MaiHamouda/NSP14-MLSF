@@ -150,6 +150,4 @@ If you use these models or the dataset, please cite:
 - Dataset (`dataset/`): CC-BY-4.0 (see `dataset/LICENSE`).
 
 ## Contact
-maikhaled7082@gmail.com
-maryam.m.y2003@gmail.com
-tamer_mohamad@pharm.kfs.edu.eg
+maikhaled7082@gmail.com or maryam.m.y2003@gmail.com or tamer_mohamad@pharm.kfs.edu.eg
