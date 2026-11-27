@@ -1,8 +1,6 @@
 # Benchmarking Virtual Screening Workflows for SARS-CoV-2 NSP14 N7-Methyltransferase: Target-Specific Machine Learning Re-Scoring Improves Retrospective Enrichment of Bisubstrate Inhibitors
 
-This repository provides top-performing, target-specific Machine Learning Scoring Functions (MLSFs) for the virtual screening of SARS-CoV-2 NSP14 N7-methyltransferase (MTase) bisubstrate inhibitors. It includes both structure-based (docking-dependent PLEC) and ligand-based (docking-free ECFP4) models, alongside a curated dataset of actives, true inactives, and decoys, as described in our study:
-
-> [ Paper citation to be added upon publication ]
+This repository provides top-performing, target-specific Machine Learning Scoring Functions (MLSFs) for the virtual screening of SARS-CoV-2 NSP14 N7-methyltransferase (MTase) bisubstrate inhibitors. It includes both structure-based (docking-dependent PLEC) and ligand-based (docking-free ECFP4) models, alongside a curated dataset of actives, true inactives, and decoys, as described in our study: https://doi.org/10.2147/DDDT.S639364 
 
 ## Contents
 
