@@ -142,7 +142,8 @@ The `example/` folder is organized into three subfolders and the NSP14 receptor 
 ## Citation
 
 If you use these models or the dataset, please cite:
-> Yusuf, Maryam M., Mai K. Hamouda, Stefan Günther, and Tamer M. Ibrahim. 2026. “Benchmarking Virtual Screening Workflows for SARS-CoV-2 NSP14 N7-Methyltransferase: Target-Specific Machine Learning Re-Scoring Improves Retrospective Enrichment of Bisubstrate Inhibitors.” Drug Design, Development and Therapy 20 (November): 1–26. https://doi.org/10.2147/DDDT.S639364.
+> Yusuf MM, Hamouda MK, Günther S, Ibrahim TM. Benchmarking Virtual Screening Workflows for SARS-CoV-2 NSP14 N7-Methyltransferase: Target-Specific Machine Learning Re-Scoring Improves Retrospective Enrichment of Bisubstrate Inhibitors. Drug Des Devel Ther. 2026;20:639364
+https://doi.org/10.2147/DDDT.S639364
 
 ## License
 
